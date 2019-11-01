@@ -37,6 +37,10 @@ https://tech-tokyobay.manju.tokyo/archives/369
 >         return bounds.insetBy(dx: 50.0, dy: 0.0)
 >     }
 
+-How To Change UITextfield Placeholder Color in Swift 3.0
+
+https://iosdevcenters.blogspot.com/2016/11/how-to-change-uitexefield-placeholder.html
+
 -[Swift4/Cocoa] AVPlayerViewとNotificationCenterで動画をループ再生
 
 https://joyplot.com/documents/2018/06/23/swift-avplayerview-loop/
