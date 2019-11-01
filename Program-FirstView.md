@@ -18,6 +18,25 @@ https://teratail.com/questions/46312
 > textField.layer.borderWidth  = 1
 > textField.layer.masksToBounds = true
 
+-UITextFieldに余白（パディング、マージン）を持たせる【正攻法】
+
+https://tech-tokyobay.manju.tokyo/archives/369
+
+> //入力したテキストの余白
+>     override func textRect(forBounds bounds: CGRect) -> CGRect {
+>         return bounds.insetBy(dx: 10.0, dy: 0.0)
+>     }
+>     
+>     //編集中のテキストの余白
+>     override func editingRect(forBounds bounds: CGRect) -> CGRect {
+>         return bounds.insetBy(dx: 30.0, dy: 0.0)
+>     }
+>     
+>     //プレースホルダーの余白
+>     override func placeholderRect(forBounds bounds: CGRect) -> CGRect {
+>         return bounds.insetBy(dx: 50.0, dy: 0.0)
+>     }
+
 -[Swift4/Cocoa] AVPlayerViewとNotificationCenterで動画をループ再生
 
 https://joyplot.com/documents/2018/06/23/swift-avplayerview-loop/
