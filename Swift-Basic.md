@@ -28,6 +28,21 @@
 >     print("num: \(num)")
 > }
 
+-while文
+
+> var count = 0
+> var total = 0
+> while count < 5 {
+>     count += 1
+>     total += count
+> }
+> print("count: \(count) total: \(total)")
+
+> var count = 1
+> repeat {
+>     print("処理実行") // repeat-while文のため、この処理は最低1回実行される
+>     count += 1
+> } while(count < 1)
 
 https://qiita.com/funafuna/items/4da8016b2d1e13cec538
 
