@@ -2,21 +2,32 @@
 
 ##Basic
 
+-try catch
+
+> do {
+>                 try コマンド
+>             }
+>             catch {
+>             }
+
 -random
 
 IntやFloat
 
 > // 1から10までのIntを生成
+
 > let iValue = Int.random(in: 1 ... 10)
 > print(iValue)
 >  
 > // 1から3未満のFloatを生成
+
 > let fValue = Float.random(in: 1 ..< 3)
 > print(fValue)
 
 コレクションから要素をランダム
 
 > // コレクションからランダムに値を取得
+
 > let animals = ["cat", "dog", "pig", "horse", "kangaroo"]
 > animals.randomElement()! // 配列が空ではないことが自明なので強制アンラップしてよい
 >  
@@ -29,6 +40,7 @@ IntやFloat
 コレクションの要素をシャッフル
 
 // シャッフル
+
 let shuffledAnimals = animals.shuffled()
 print(shuffledAnimals) // ex. ["horse", "pig", "dog", "kangaroo", "cat"]
 
@@ -50,6 +62,7 @@ https://dev.classmethod.jp/smartphone/iphone/wwdc18-random-number-generator/
 
 >     // デフォルト実装
 >     // プロトコル適合先で実装しなくてもエラーにならなくなる
+5
 >     func sayAge() {
 >         print("My age is 10")
 >     }
