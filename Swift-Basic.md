@@ -62,7 +62,7 @@ https://dev.classmethod.jp/smartphone/iphone/wwdc18-random-number-generator/
 
 >     // デフォルト実装
 >     // プロトコル適合先で実装しなくてもエラーにならなくなる
-5
+
 >     func sayAge() {
 >         print("My age is 10")
 >     }
