@@ -86,3 +86,16 @@ https://iosdevcenters.blogspot.com/2016/11/how-to-change-uitexefield-placeholder
 -[Swift4/Cocoa] AVPlayerViewとNotificationCenterで動画をループ再生
 
 https://joyplot.com/documents/2018/06/23/swift-avplayerview-loop/
+
+-UINavigationBarをスクロールで表示/非表示させる方法【TableView】【ライブラリなし】
+
+>         //ナビゲーション表示
+>
+>         navigationController?.setNavigationBarHidden(false, animated: true)
+> 
+> 
+>         //ナビゲーション隠す
+> 
+>         navigationController?.setNavigationBarHidden(true, animated: true)
+
+https://qiita.com/suzuhiroruri@github/items/99e6363bc83198eb45f5
