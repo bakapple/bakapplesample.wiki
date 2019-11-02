@@ -39,4 +39,20 @@ https://dev.classmethod.jp/smartphone/iphone/wwdc18-random-number-generator/
 
 -【Swift】delegate実装の流れ
 
+> protocol greetingDelegate {
+
+>     func sayHello()
+>     func sayName()
+>     func sayAge()
+> }
+
+> extension greetingDelegate {
+
+>     // デフォルト実装
+>     // プロトコル適合先で実装しなくてもエラーにならなくなる
+>     func sayAge() {
+>         print("My age is 10")
+>     }
+> }
+
 https://qiita.com/s_emoto/items/04505ed549178555b10b
