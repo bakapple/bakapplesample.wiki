@@ -10,6 +10,22 @@
 >             catch {
 >             }
 
+-for文
+
+> for i in 1..<10 {
+>     print("i: \(i)")
+> }
+
+> // 配列
+
+> let arrayData = [3, 5, 8, 10]
+
+> for data in arrayData {
+>     print("data: \(data)")
+> }
+
+https://qiita.com/funafuna/items/4da8016b2d1e13cec538
+
 -random
 
 IntやFloat
