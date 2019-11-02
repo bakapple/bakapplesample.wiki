@@ -24,6 +24,11 @@
 >     print("data: \(data)")
 > }
 
+> for num in stride(from: 10, to: 50, by: 3) {
+>     print("num: \(num)")
+> }
+
+
 https://qiita.com/funafuna/items/4da8016b2d1e13cec538
 
 -random
