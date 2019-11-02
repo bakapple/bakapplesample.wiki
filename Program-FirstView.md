@@ -2,8 +2,8 @@
 
 -[Swift 4.2] キーボード表示時に画面をずらして、TextField等が隠れないようにする[iOS 12]
 
- // MARK: - ライ> フサイクル
-
+ // MARK: - ライフサイクル
+> 
 >     override func viewWillAppear(_ animated: Bool) {
 >         super.viewWillAppear(animated)
 >         configureObserver()  //Notification発行
