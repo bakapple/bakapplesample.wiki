@@ -107,3 +107,65 @@
 > }
 
 https://docs.fabo.io/swift/mapkit/006_pin.html
+
+-
+
+//選択したアノテーションにボタンを追加する
+    func mapView(_ mapView: MKMapView, viewFor annotation: MKAnnotation) -> MKAnnotationView? {
+        //ユーザーにアノテーションが適用されるのを防ぐ
+        if annotation is MKUserLocation {
+            return nil
+        }
+
+        let pinID = "pin"
+        var annotationView = mapView.dequeueReusableAnnotationView(withIdentifier: pinID) as? MKMarkerAnnotationView
+        if annotationView == nil {
+            annotationView = MKMarkerAnnotationView(annotation: annotation, reuseIdentifier: pinID)
+        } else {
+            annotationView?.annotation = annotation
+        }
+
+        //マーカー設置の時アニメーションをつける
+        annotationView?.animatesWhenAdded = true
+        //マーカーアノテーションにコールアウトを表示
+        annotationView?.canShowCallout = true
+        //コールアウトを表示 ☆★☆★☆★これがないとタップしてもコールアウトが表示されない☆★☆★☆★
+        let centerButton = UIButton()
+        centerButton.frame = CGRect(x: 0, y: 0, width: 80, height: 40)
+        centerButton.setTitle("バブル", for: UIControlState.normal)
+        annotationView?.detailCalloutAccessoryView = centerButton
+
+        //左ボタンをアノテーションビューに追加する。
+        let leftButton = UIButton()
+        leftButton.frame = CGRect(x: 0, y: 0, width: 40, height: 40)
+        leftButton.setTitle("左", for: UIControlState.normal)
+        leftButton.setTitleColor(UIColor.black, for: UIControlState.normal)
+        annotationView?.leftCalloutAccessoryView = leftButton
+
+
+        //右ボタンをアノテーションビューに追加する。
+        let rightButton = UIButton()
+        rightButton.frame = CGRect(x: 0, y: 0, width: 40, height: 40)
+        rightButton.setTitle("右", for: UIControlState.normal)
+        rightButton.setTitleColor(UIColor.black, for: UIControlState.normal)
+        annotationView?.rightCalloutAccessoryView = rightButton
+
+        return annotationView
+        }
+
+    //吹き出しアクササリー押下時の呼び出しメソッド
+    func mapView(_ mapView: MKMapView, annotationView view: MKAnnotationView, calloutAccessoryControlTapped control: UIControl) {
+        // !!!!☆★☆★　型キャストでmarkerTintColorを使えるようにする
+        //if letの範囲をif~else~全体にすることでelseでもmarkerTintColorを使えるようにする
+        if let annotationView = view as? MKMarkerAnnotationView {
+            if(control == view.leftCalloutAccessoryView) {
+
+                    annotationView.markerTintColor = .blue
+
+            } else {
+                mapView.removeAnnotation(view.annotation!)
+                //マーカーを赤に戻さないと、青にして削除した後に追加したマーカーが青になる
+                annotationView.markerTintColor = .red
+            }
+        }
+    }
