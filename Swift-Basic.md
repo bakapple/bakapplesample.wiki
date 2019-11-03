@@ -150,3 +150,9 @@ https://qiita.com/s_emoto/items/04505ed549178555b10b
 
 > let storyboard = UIStoryboard(name: "Main", bundle: nil)
 > let vc = storyboard.instantiateViewController(withIdentifier: "ViewController")
+
+#Device
+
+-Device向きの取得
+
+https://qiita.com/shirahama_x/items/dd4ce9851c2cc0a1cae1
