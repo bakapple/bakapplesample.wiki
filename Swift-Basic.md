@@ -10,6 +10,40 @@
 >             catch {
 >             }
 
+-enum
+
+> /// Enum定義
+
+> enum LanguageColor: String {
+>     case javascript
+>     case swift
+
+>     var color: String {
+>         switch self {
+>         case .javascript: return "f1e05a"
+>         case .swift: return "f9332e"
+>         }
+>     }
+> }
+
+> // 使うところ
+
+> let language1: String = "javascript"
+
+> if let color = LanguageColor(rawValue: language1)?.color {
+>     print(color)
+>     //=> f1e05a
+> }
+
+> let language2: String = "swift"
+
+> if let color = LanguageColor(rawValue: language2)?.color {
+>     print(color)
+>     //=> f9332e
+> }
+
+https://teratail.com/questions/130795
+
 -for文
 
 > for i in 1..<10 {
