@@ -99,3 +99,42 @@ https://joyplot.com/documents/2018/06/23/swift-avplayerview-loop/
 >         navigationController?.setNavigationBarHidden(true, animated: true)
 
 https://qiita.com/suzuhiroruri@github/items/99e6363bc83198eb45f5
+
+#実験
+
+##Storyboard上のTableViewのCellから少ないカスタマイズで高さを取得する実験
+
+
+>         //不使用
+>         //Cell内のセルのサイズを取得して高さを返す
+>         let cell:HomeMenuCell = tableView.cellForRow(at: indexPath)!
+>         if ( cell == nil ) {
+>             return super.tableView(tableView, heightForRowAt: indexPath)
+>         }
+>         
+>         //Error
+> //        do {
+>             try height = Double(cell.frame.size.height)
+>         } catch { print("error") }
+>     
+>         //Error
+>         if ( height < 0 ) {
+>             height = Double(cell.subviews.first!.frame.size.height)
+>         }
+>     
+>         //Error
+>         for cell in cell.subviews {
+>             if Double(height) < Double(cell.frame.size.height) {
+>                 height = Double(cell.frame.size.height)
+>             }
+>         }
+
+>         //Error
+>         height = Double(cell.contentView.frame.size.height)
+>     
+>         for cell in cell.contentView.subviews {
+>             if Double(height) < Double(cell.frame.size.height) {
+>                 height = Double(cell.frame.size.height)
+>             }
+>         }
+
