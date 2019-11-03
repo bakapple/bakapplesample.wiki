@@ -117,6 +117,10 @@ print(shuffledAnimals) // ex. ["horse", "pig", "dog", "kangaroo", "cat"]
 
 https://dev.classmethod.jp/smartphone/iphone/wwdc18-random-number-generator/
 
+-文字列変換
+
+https://qiita.com/HIRO-NET/items/b9720ccb3c86e85e5872
+
 ##Delegate Pattern
 
 -【Swift】delegate実装の流れ
