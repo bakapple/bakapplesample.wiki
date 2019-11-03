@@ -143,3 +143,10 @@ https://qiita.com/HIRO-NET/items/b9720ccb3c86e85e5872
 > }
 
 https://qiita.com/s_emoto/items/04505ed549178555b10b
+
+#Storyboard
+
+-Codeから取得
+
+> let storyboard = UIStoryboard(name: "Main", bundle: nil)
+> let vc = storyboard.instantiateViewController(withIdentifier: "ViewController")
