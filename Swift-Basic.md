@@ -83,6 +83,12 @@ https://qiita.com/tatetate55/items/dd194736a37c1ec4fe63
 
 https://qiita.com/funafuna/items/4da8016b2d1e13cec538
 
+-SwiftでIntをUInt32に変換する
+
+var x = UInt32(yourInt)
+
+https://codeday.me/jp/qa/20190101/97140.html
+
 -random
 
 IntやFloat
