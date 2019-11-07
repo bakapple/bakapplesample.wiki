@@ -130,6 +130,12 @@ https://dev.classmethod.jp/smartphone/iphone/wwdc18-random-number-generator/
 
 https://qiita.com/HIRO-NET/items/b9720ccb3c86e85e5872
 
+-文字列除去
+
+> let nonewline = text.components(separatedBy: .whitespacesAndNewlines).joined(separator: " ")
+
+https://qiita.com/Yokemura/items/0beac5be04118c4a9774
+
 ##Delegate Pattern
 
 -【Swift】delegate実装の流れ
