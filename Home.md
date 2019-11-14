@@ -2,7 +2,7 @@ Hello.This is BAKAPPLE Corporation.
 
 #Web(Mirror)
 
-http://bakapple.sakura.ne.jp/wp1/bak-apple-corporation/
+https://www.bakapple.com/
 
 #Promotion Video
 
