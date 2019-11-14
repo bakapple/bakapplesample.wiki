@@ -1,6 +1,6 @@
 Hello.This is BAKAPPLE Corporation.
 
-#Web(Mirror)
+#Web
 
 https://www.bakapple.com/
 
